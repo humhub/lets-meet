@@ -6,35 +6,35 @@
 
 .lets-meet-container {
     background-color: var(--bs-secondary-bg);
-    border-radius: 4px;
-    padding: 8px 8px 0 8px;
+    border-radius: var(--bs-border-radius-sm);
+    padding: .5rem .5rem 0 .5rem;
     overflow: hidden;
 }
 
 .slots-container, .controls-container, .votes-container, .totals-container, .best-options-container {
     display: flex;
     flex-direction: row;
-    padding: 8px;
-    border-radius: 4px;
+    padding: .5rem;
+    border-radius: var(--bs-border-radius-sm);
     background-color: var(--bs-body-bg);
     overflow: hidden;
-    margin-bottom: 8px;
+    margin-bottom: .5rem;
     width: 100%;
 }
 
 .results-container {
-    padding: 8px;
-    border-radius: 4px;
+    padding: .5rem;
+    border-radius: var(--bs-border-radius-sm);
     background-color: var(--bs-body-bg);
     overflow: hidden;
-    margin-bottom: 8px;
+    margin-bottom: .5rem;
     width: 100%;
 }
 
 .icons-cell {
     display: flex;
     flex-direction: column;
-    padding: 0 16px 0 8px;
+    padding: 0 1rem 0 .5rem;
     min-width: 44px;
     justify-content: center;
 }
@@ -44,25 +44,25 @@
     flex: 1;
     align-items: center;
     justify-content: center;
-    min-height: 40px;
+    min-height: 2.5rem;
 }
 
 .dates-cell {
     display: flex;
     flex-direction: row;
-    gap: 16px;
+    gap: 1rem;
 }
 .day-cell {
     display: flex;
     white-space: nowrap;
-    font-weight: bold;
-    min-height: 40px;
+    font-weight: 600;
+    min-height: 2.5rem;
     align-items: center;
 }
 
 .times-container {
     display: flex;
-    gap: 8px;
+    gap: .5rem;
 }
 
 .scrollable-container {
@@ -72,9 +72,9 @@
 .time-slot, .time-slot-vote {
     display: flex;
     background-color: var(--bs-tertiary-bg);
-    border-radius: 4px;
-    padding: 8px;
-    min-height: 40px;
+    border-radius: var(--bs-border-radius-sm);
+    padding: .5rem;
+    min-height: 2.5rem;
     white-space: nowrap;
     align-items: center;
     justify-content: center;
@@ -110,7 +110,7 @@
 }
 
 .expanded-vote {
-    border-radius: 4px;
+    border-radius: var(--bs-border-radius-sm);
     overflow: hidden;
 }
 
@@ -152,7 +152,7 @@
 
 .results-container .votes-container {
     padding: 0;
-    margin-bottom: 8px;
+    margin-bottom: .5rem;
 }
 
 .results-container .votes-container:last-of-type {
@@ -169,5 +169,5 @@
 
 .best-options-container {
     flex-direction: column;
-    gap: 4px;
+    gap: .25rem;
 }
