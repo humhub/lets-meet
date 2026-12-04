@@ -189,10 +189,10 @@ class IndexController extends ContentContainerController
         }
 
         return $this->asJson(UserPicker::filter([
-            'query' => $this->contentContainer->getMembershipUser()->andWhere(['<>', 'user.id', Yii::$app->user->id]),
+            'query' => $this->contentContainer->getMembershipUser()->visible()->andWhere(['<>', 'user.id', Yii::$app->user->id]),
             'keyword' => $keyword,
             'fillUser' => true,
-            'fillQuery' => $this->contentContainer->getMembershipUser()->andWhere(['<>', 'user.id', Yii::$app->user->id]),
+            'fillQuery' => $this->contentContainer->getMembershipUser()->visible()->andWhere(['<>', 'user.id', Yii::$app->user->id]),
             'disabledText' => Yii::t(
                 'SpaceModule.base',
                 'This user is not a member of this space.',
