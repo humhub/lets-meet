@@ -23,6 +23,14 @@ final class NewInviteNotification extends AbstractLetsMeetNotification
         return Yii::t('LetsMeetModule.notification', "{organizer} invites you to vote on {meeting} Let’s Meet in the Space {space}.", self::sentenceParams($params));
     }
 
+    /**
+     * @inheritdoc
+     */
+    protected function getRedactedMessage(array $params): ?string
+    {
+        return Yii::t('LetsMeetModule.notification', '{displayName} invites you to vote on a meeting time.', $params);
+    }
+
     protected function getMailSubject(array $params): string
     {
         return Yii::t('LetsMeetModule.notification', "{organizer} invites you to vote on {meeting} Meeting Let's Meet", $params);
