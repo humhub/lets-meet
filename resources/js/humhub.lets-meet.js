@@ -327,9 +327,13 @@ humhub.module('letsMeet', function (module, require, $) {
         };
     };
 
-    require('vue').registerPickerSource('letsMeet.time', timeSource);
+    // The Vue runtime is an ES module: `require('vue')` is there from init() on, not when this script runs
+    const init = function () {
+        require('vue').registerPickerSource('letsMeet.time', timeSource);
+    };
 
     module.export({
+        init: init,
         WallEntry: WallEntry,
         Form: Form,
         isDayAvailable: isDayAvailable,
