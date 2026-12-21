@@ -80,13 +80,13 @@ class LetsMeetCest
         $I->click('Edit Vote');
         $I->waitForText('Save Vote');
 
-        $I->click(".times-container:nth-of-type(1) .expanded-vote:nth-of-type(1) .vote-decline");
-        $I->click(".times-container:nth-of-type(1) .expanded-vote:nth-of-type(2) .vote-decline");
-        $I->click(".times-container:nth-of-type(1) .expanded-vote:nth-of-type(3) .vote-decline");
+        $I->click("div.times-container:nth-of-type(1) div.expanded-vote:nth-of-type(1) .vote-decline");
+        $I->click("div.times-container:nth-of-type(1) div.expanded-vote:nth-of-type(2) .vote-decline");
+        $I->click("div.times-container:nth-of-type(1) div.expanded-vote:nth-of-type(3) .vote-decline");
 
-        $I->click(".times-container:nth-of-type(2) .expanded-vote:nth-of-type(1) .vote-decline");
-        $I->click(".times-container:nth-of-type(2) .expanded-vote:nth-of-type(2) .vote-decline");
-        $I->click(".times-container:nth-of-type(2) .expanded-vote:nth-of-type(3) .vote-accept");
+        $I->click("div.times-container:nth-of-type(2) div.expanded-vote:nth-of-type(1) .vote-decline");
+        $I->click("div.times-container:nth-of-type(2) div.expanded-vote:nth-of-type(2) .vote-decline");
+        $I->click("div.times-container:nth-of-type(2) div.expanded-vote:nth-of-type(3) .vote-accept");
 
         $I->click('Save Vote');
         $I->waitForText('Edit Vote');
